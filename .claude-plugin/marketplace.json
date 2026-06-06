@@ -1,0 +1,22 @@
+{
+  "name": "stellar-ai",
+  "owner": {
+    "name": "Stellar AI"
+  },
+  "plugins": [
+    {
+      "name": "stellar-ai-devkit",
+      "source": {
+        "source": "github",
+        "repo": "ViacheslavPokusaev/stellar-ai-devkit"
+      }
+    },
+    {
+      "name": "understand-anything",
+      "source": {
+        "source": "github",
+        "repo": "Lum1104/Understand-Anything"
+      }
+    }
+  ]
+}

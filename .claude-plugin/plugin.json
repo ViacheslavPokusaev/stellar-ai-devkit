@@ -1,0 +1,11 @@
+{
+  "name": "stellar-ai-devkit",
+  "version": "0.3.0",
+  "description": "Stellar AI DevKit — spec-driven разработка: навык implement с гейтами человека и контекстом из графа Understand-Anything.",
+  "author": {
+    "name": "Stellar AI"
+  },
+  "keywords": ["spec-driven", "workflow", "claude-code", "understand-anything"],
+  "dependencies": ["understand-anything"],
+  "hooks": "./hooks/hooks.json"
+}
